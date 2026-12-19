@@ -1,5 +1,5 @@
 // =============================================================
-//  mods/game.js · YOUR ARENA
+//  mods/game.js · Rivals
 //
 //  This file holds DATA: words and colours. The game reads it
 //  every time it starts. Change something, press "Commit changes",
